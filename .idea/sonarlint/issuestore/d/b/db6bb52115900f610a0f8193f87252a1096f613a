@@ -1,0 +1,10 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Ï¹ÈÔûÿÿÿÿ8áÉ’¡3J$8491786a-aeb6-4b86-b50a-a7083c645f22
+r	java:S106"+Replace this use of System.out by a logger.(¿°á“úÿÿÿÿ8äÉ’¡3J$9b3e7643-cf02-405e-ad67-e4282439f554
+m	java:S106"+Replace this use of System.out by a logger.(ÎÑ²±8äÉ’¡3J$7d74c1ff-cef2-48e7-8f9b-ce56f5831539
+m	java:S106""+Replace this use of System.out by a logger.(Œ®†Î8»ü’¡3J$deb06d10-e00d-41ec-9332-0acbc1eb2b6a
+r	java:S106$"+Replace this use of System.out by a logger.(ìÿ¾Úÿÿÿÿÿ8½¨¡3J$e750f5e4-b129-4790-923d-1ed6e3df0371
+p
+java:S1128"-Remove this unused import 'Model.ItemPedido'.(†Øëˆ8ñÌò¡3J$23a5636e-b8cb-4a49-bc2e-c5270290a4d7
+s
+java:S1128"0Remove this unused import 'java.util.ArrayList'.(÷‰îƒ8òÌò¡3J$ad68a619-72c0-48d9-83fd-0016446edb8c

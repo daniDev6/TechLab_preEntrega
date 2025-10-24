@@ -1,0 +1,12 @@
+
+œ	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(¹Ÿ¨€8×Ó¥ı3J$8369ad84-994f-4450-b10e-619b78ab7011
+
+java:S1104"UMake productos a static final constant or non-public and provide accessors if needed.(ù©”ñÿÿÿÿÿ8×Ó¥ı3J$6222cd84-169c-43c8-9d44-7f81da8407a7
+±
+java:S1319"iThe type of "productos" should be an interface such as "List" rather than the implementation "ArrayList".(ù©”ñÿÿÿÿÿ8×Ó¥ı3J$98ca7a3d-de4b-487e-9979-a339d7ca4c18
+w
+java:S1444"/Make this "public static productos" field final(ù©”ñÿÿÿÿÿ8œ°ı3J$9b19f1cc-11f9-42e1-a76d-222975192620
+e
+java:S2386"Make this member "protected".(ù©”ñÿÿÿÿÿ8“œ°ı3J$e90e2ea1-2510-49b4-a888-2c1c84a74f6c
+`
+java:S1118	"Hide this public constructor.(ƒ£Ç8üë´ı3J$9453fc42-58a3-4b29-88d6-cc482861c026

@@ -1,0 +1,23 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Ï¹ÈÔûÿÿÿÿ8Ë¾‘œ¡3J$d7207f8b-07ed-4718-ab4a-bce01863f436
+
+java:S4973"<Strings and Boxed types should be compared using "equals()".(ÿÐ€8Ë¾‘œ¡3J$8ce18844-1eeb-4cb8-a867-f6a4e605e296
+n
+java:S2440	"+Remove this instantiation of "ProductosBD".(™»øâ8ÝÓ‘œ¡3J$283e21fa-b639-4ff5-8694-f7cc855f120f
+x
+java:S2209"5Change this instance-reference to a static reference.(¤¯…¼8ÞÓ‘œ¡3J$c60896d5-f83d-43c3-bb67-2e1e11678bfc
+x
+java:S2209"5Change this instance-reference to a static reference.(¤¯…¼8ÞÓ‘œ¡3J$aeaf8ab1-9152-4791-a370-55644e54b428
+v
+java:S2209 "5Change this instance-reference to a static reference.(Â»d8ßÓ‘œ¡3J$57e29e1a-4130-44fe-b491-4671ed0fbc33
+x
+java:S2209$"5Change this instance-reference to a static reference.(¿ú‡æ8àÓ‘œ¡3J$1af98b1d-cedb-4b7d-92bf-3e270c018a3d
+r	java:S106%"+Replace this use of System.out by a logger.(Èêðšûÿÿÿÿ8àÓ‘œ¡3J$b940000d-7c47-45cb-9bd9-3e07adc73726
+m	java:S106+"+Replace this use of System.out by a logger.(õãÈÏ8áÓ‘œ¡3J$8fdbfcc5-1894-4c29-834f-5137dcdb0a69
+r	java:S106-"+Replace this use of System.out by a logger.(£ÿ‰ùÿÿÿÿ8áÓ‘œ¡3J$0c8bda57-d936-445c-a75d-6da8f14f114e
+r	java:S1064"+Replace this use of System.out by a logger.(ôÏ˜íüÿÿÿÿ8âÓ‘œ¡3J$5e8ab567-92a9-4ccb-b60f-8363ff2eab1f
+}
+java:S22096"5Change this instance-reference to a static reference.(Æ˜ßúÿÿÿÿ8ãÓ‘œ¡3J$4d2c9127-2fa2-407a-a7bf-637cf72bd8df
+r	java:S1067"+Replace this use of System.out by a logger.(ÏÌ½÷þÿÿÿÿ8ãÓ‘œ¡3J$b96409bd-e969-452c-a2a0-3393b10038ca
+s
+java:S1128"0Remove this unused import 'java.util.ArrayList'.(÷‰îƒ8ú»—œ¡3J$f791639a-9c97-4bab-a44b-00dc0bf6e730

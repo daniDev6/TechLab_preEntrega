@@ -1,0 +1,12 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Ï¹ÈÔûÿÿÿÿ8åÃôñ 3J$1fc89e44-7c96-4f73-b492-153502e59edc
+
+java:S1488"[Immediately return this expression instead of assigning it to the temporary variable "num".(¿ıµî8æÃôñ 3J$578440d6-5786-4db0-89ae-744c4c8ec220
+£
+java:S1488"[Immediately return this expression instead of assigning it to the temporary variable "num".(óü™ùøÿÿÿÿ8áÚÉò 3J$beb01bf2-36cb-4eea-95a4-9ef9d4b7fde1
+r	java:S106	"+Replace this use of System.out by a logger.(‘‘Ú°úÿÿÿÿ8êÃôñ 3J$acce3c3d-44d0-483b-973f-a0c189781d09
+r	java:S106"+Replace this use of System.out by a logger.(óÈ£Åüÿÿÿÿ8Šöõñ 3J$648aa5a1-ecf5-44a9-8056-bad8bcaf4d69
+m	java:S106"+Replace this use of System.out by a logger.(èæÿ8Œöõñ 3J$b45fa79a-f27c-461e-b509-04e76695e640
+r	java:S106"+Replace this use of System.out by a logger.(‘‘Ú°úÿÿÿÿ8´‘Éò 3J$22cac539-6fcb-4c24-b654-e442df9e62bb
+r	java:S106 "+Replace this use of System.out by a logger.(óÈ£Åüÿÿÿÿ8æÚÉò 3J$332a188d-00e4-403b-83b2-6b5e47696201
+l	java:S106!"+Replace this use of System.out by a logger.(ğÓ«'8æÚÉò 3J$f3a9eda9-dcd5-439b-b416-74b8e4133e12

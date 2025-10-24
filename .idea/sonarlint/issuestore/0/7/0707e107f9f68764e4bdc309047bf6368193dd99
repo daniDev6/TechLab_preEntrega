@@ -1,0 +1,20 @@
+
+œ	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(á–Ì“8éË¨¡3J$eb573ab4-f978-4152-a67f-d756982cc664
+³
+java:S1319"pThe return type of this method should be an interface such as "List" rather than the implementation "ArrayList".(™úÊä8éË¨¡3J$914c4fe7-424a-4e3c-b052-937d583c2b57
+­
+java:S1319"kThe type of "itemPedidos" should be an interface such as "List" rather than the implementation "ArrayList".(ùıÈ=8éË¨¡3J$375f4169-bf87-4665-a187-39f852fac521
+³
+java:S1319&"kThe type of "itemPedidos" should be an interface such as "List" rather than the implementation "ArrayList".(¥ë¬Åúÿÿÿÿ8éË¨¡3J$371e8c85-6788-4084-91bb-35961372aa73
+¡
+java:S2293"YReplace the type specification in this constructor call with the diamond operator ("<>").(Ÿåä¬ÿÿÿÿÿ8éË¨¡3J$0a070b91-436e-4a23-8ae8-23046143b37a
+y
+java:S2696"6Make the enclosing method "static" or remove this set.(ªçü™8¤á¨¡3J$6c294572-c741-477f-a8bc-039fe4c80b08
+x
+java:S2209"5Change this instance-reference to a static reference.(ªçü™8¤á¨¡3J$c4c34e82-f0f6-4a8a-84f7-ff87f5a83ce3
+m
+java:S3010"%Remove this assignment of "idPedido".(²ë™îûÿÿÿÿ8¥á¨¡3J$6a633a86-25ab-4d8f-8e43-a8c11018b9a4
+m
+java:S3010'"%Remove this assignment of "idPedido".(Ò…Ğùÿÿÿÿ8¦á¨¡3J$4ac6e7fc-1a06-46a9-917b-7d32588218cc
+}
+java:S2209'"5Change this instance-reference to a static reference.(Ò…Ğùÿÿÿÿ8¦á¨¡3J$a460a8df-5788-46be-a006-50e6b6a2b816

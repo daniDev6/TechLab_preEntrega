@@ -1,0 +1,6 @@
+
+¡	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(Ï¹ÈÔûÿÿÿÿ8­¸±¡ 3J$02802b45-e3c9-46fa-9f92-ccd7d40bf433
+‚
+java:S1172"?Remove these unused method parameters "idProducto", "cantidad".(Ë†¾Ô8ÐèÄ¡ 3J$4c28e6af-0479-475a-84f4-def131707f42
+p
+java:S1128"-Remove this unused import 'Model.ItemPedido'.(†Øëˆ8ÐèÄ¡ 3J$f4391f44-2e2a-4584-b25f-9c1cfddf2c72
